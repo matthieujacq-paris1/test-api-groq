@@ -4,12 +4,15 @@ Application web simple pour générer une liste de lieux à visiter et de choses
 - les villes/zones fournies par l'utilisateur,
 - le nombre de jours choisi.
 
-Le backend utilise l'API Groq via le SDK `openai`.
+Le backend utilise:
+- l'API Groq via le SDK `openai` (itinéraire),
+- l'API Hugging Face Inference (génération d'image par jour).
 
 ## Prérequis
 
 - Node.js 20+
 - Une clé API Groq
+- Un token Hugging Face (`HF_TOKEN`)
 
 ## Installation
 
@@ -21,6 +24,7 @@ Créez un fichier `.env` à la racine:
 
 ```bash
 GROQ_API_KEY=votre_cle_api
+HF_TOKEN=votre_token_huggingface
 PORT=3000
 ```
 
