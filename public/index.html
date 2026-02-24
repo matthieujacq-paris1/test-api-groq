@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan Inde — Itinéraire intelligent</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Idées de lieux et activités en Inde</h1>
+      <p class="subtitle">
+        Entrez des villes (ou zones proches) et une durée pour obtenir un plan jour par jour.
+      </p>
+
+      <form id="planner-form" class="card">
+        <label for="cities">Villes / zones (séparées par des virgules)</label>
+        <textarea
+          id="cities"
+          name="cities"
+          rows="3"
+          placeholder="Ex: Delhi, Agra, Jaipur"
+          required
+        ></textarea>
+
+        <label for="days">Nombre de jours</label>
+        <input id="days" name="days" type="number" min="1" max="30" value="7" required />
+
+        <label for="preferences">Préférences (optionnel)</label>
+        <textarea
+          id="preferences"
+          name="preferences"
+          rows="2"
+          placeholder="Ex: plutôt culture, street food, peu de marche"
+        ></textarea>
+
+        <button id="submit-btn" type="submit">Générer le plan</button>
+      </form>
+
+      <section class="card result-card">
+        <h2>Résultat</h2>
+        <p id="status" class="status">Prêt.</p>
+        <pre id="result" class="result"></pre>
+      </section>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
